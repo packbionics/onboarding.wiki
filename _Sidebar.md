@@ -12,3 +12,4 @@ Required topics are bold
 * [**Unit Testing**](https://github.com/packbionics/onboarding/wiki/Unit-Testing)
 * [Python](https://github.com/packbionics/onboarding/wiki/Python)
 * [C](https://github.com/packbionics/onboarding/wiki/C)
+* [Machine Learning](https://github.com/packbionics/onboarding/wiki/Machine-Learning)
