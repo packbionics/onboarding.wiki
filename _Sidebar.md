@@ -13,3 +13,4 @@ Required topics are bold
 * [Python](https://github.com/packbionics/onboarding/wiki/Python)
 * [C](https://github.com/packbionics/onboarding/wiki/C)
 * [Machine Learning](https://github.com/packbionics/onboarding/wiki/Machine-Learning)
+* [UML](https://github.com/packbionics/onboarding/wiki/UML)
