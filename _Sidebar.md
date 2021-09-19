@@ -14,3 +14,4 @@ Required topics are bold
 * [C](https://github.com/packbionics/onboarding/wiki/C)
 * [Machine Learning](https://github.com/packbionics/onboarding/wiki/Machine-Learning)
 * [UML](https://github.com/packbionics/onboarding/wiki/UML)
+* [Jetson Nano](https://github.com/packbionics/onboarding/wiki/Jetson-Nano)

@@ -17,3 +17,4 @@ Go over the list of topics one-by-one. Prioritize the topics in bold as they are
 9. [C](https://github.com/packbionics/onboarding/wiki/C)
 10. [Machine Learning](https://github.com/packbionics/onboarding/wiki/Machine-Learning)
 11. [UML](https://github.com/packbionics/onboarding/wiki/UML)
+12. [Jetson Nano](https://github.com/packbionics/onboarding/wiki/Jetson-Nano)
